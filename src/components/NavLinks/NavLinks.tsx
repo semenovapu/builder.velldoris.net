@@ -26,7 +26,7 @@ function NavLinks({
     {
       id: 1,
       text: "НАШИ ПРОЕКТЫ",
-      textNav: "structure",
+      textNav: "objects",
       click: handleClickWhatWillIget,
     },
     {
@@ -37,16 +37,16 @@ function NavLinks({
     },
   ];
 
-    const handleLinkClick = (clickFunction?: () => void) => {
-        return () => {
-          // Даем время на плавный скролл (1250ms из duration)
-          setTimeout(() => {
-            if (clickFunction) {
-              clickFunction();
-            }
-          }, 1300); // чуть больше duration
-        };
-      };
+  const handleLinkClick = (clickFunction?: () => void) => {
+    return () => {
+      // Даем время на плавный скролл (1250ms из duration)
+      setTimeout(() => {
+        if (clickFunction) {
+          clickFunction();
+        }
+      }, 1300); // чуть больше duration
+    };
+  };
 
 
   return (
@@ -57,8 +57,8 @@ function NavLinks({
             <Link
               to={info.textNav}
               duration={1250}
-              smooth={true}
-              onClick={handleLinkClick(info.click)} 
+              smooth={false}
+              onClick={handleLinkClick(info.click)}
             >
               {info.text}
             </Link>

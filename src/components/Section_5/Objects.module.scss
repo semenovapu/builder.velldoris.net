@@ -1,0 +1,432 @@
+.objects {
+  width: 100%;
+  margin: 0 0 34px 0;
+
+  &__title {
+    padding: 133px 0 34px 0;
+    font-family: "MontserratSemiBold";
+    font-size: 50px;
+    color: #000000;
+    text-align: center;
+  }
+
+  &__subTitle {
+    margin: 0 0 34px 0;
+    font-family: "MontserratRegular";
+    font-size: 36px;
+    color: #FA7902;
+    text-align: center;
+  }
+
+  &__citiesList {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0 0 12px 0;
+
+    &__item {
+      margin: 0 24px 12px 24px;
+      font-family: "MontserratRegular";
+      font-size: 26px;
+      color: #000000;
+      cursor: pointer;
+      white-space: nowrap;
+
+      &.active {
+        font-family: "MontserratBold";
+        color: #EA7211;
+        cursor: default;
+      }
+    }
+  }
+
+  &__yearsList {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0 0 18px 0;
+
+    &__item {
+      margin: 0 24px 12px 24px;
+      font-family: "MontserratRegular";
+      font-size: 26px;
+      color: #000000;
+      cursor: pointer;
+
+      &.active {
+        font-family: "MontserratBold";
+        color: #EA7211;
+        cursor: default;
+      }
+    }
+  }
+
+  &__objectsList {
+    width: 100%;
+    padding: 0 68px 0 68px;
+    box-sizing: border-box;
+    position: relative;
+
+    &__item {
+      display: none;
+
+      &__title {
+        display: none;
+        margin: 0 0 26px 0;
+        font-family: "MontserratBold";
+        font-size: 26px;
+        color: #000000;
+        line-height: 1.4;
+      }
+
+      &__img {
+        width: 50%;
+        height: 0;
+        padding-top: 46%;
+        background-size: contain;
+        background-position: center center;
+        background-repeat: no-repeat;
+      }
+
+      &__body {
+        width: 50%;
+        padding: 0 42px 0 42px;
+        box-sizing: border-box;
+
+        &__title {
+          margin: 0 0 26px 0;
+          font-family: "MontserratBold";
+          font-size: 26px;
+          color: #000000;
+          line-height: 1.4;
+        }
+
+        &__detailText {
+          margin: 0 0 24px 0;
+          font-family: "MontserratRegular";
+          font-size: 26px;
+          color: #FA7902;
+        }
+
+        &__doors {
+          margin: 0 0 0 0;
+
+          img {
+            display: inline-block;
+            width: auto;
+            height: 320px;
+            margin: 0 24px 0 0;
+          }
+
+          &__content {
+            margin: 24px 0 0 0;
+            font-family: "MontserratRegular";
+            font-size: 20px;
+            line-height: 1.4;
+          }
+        }
+      }
+
+      &.active {
+        display: flex;
+      }
+    }
+
+    &__arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      font-size: 72px;
+      color: #FA7902;
+
+      &__left {
+        left: 12px;
+      }
+
+      &__right {
+        right: 12px;
+      }
+    }
+  }
+
+  // Планшет 
+  @media (max-width: 1024px) {
+    margin: 0 0 30px 0;
+
+    &__title {
+      padding: 120px 0 30px 0;
+      font-size: 36px;
+    }
+
+    &__subTitle {
+      margin: 0 0 30px 0;
+      font-size: 30px;
+    }
+
+    &__citiesList {
+      margin: 0 0 12px 0;
+
+      &__item {
+        margin: 0 24px 12px 24px;
+        font-size: 22px;
+      }
+    }
+
+    &__yearsList {
+      margin: 0 0 18px 0;
+
+      &__item {
+        margin: 0 24px 12px 24px;
+        font-size: 22px;
+      }
+    }
+
+    &__objectsList {
+      padding: 0 60px 0 60px;
+
+      &__item {
+        display: none;
+        flex-wrap: wrap;
+
+        &__title {
+          display: block;
+          width: 100%;
+          font-size: 22px;
+          text-align: center;
+        }
+
+        &__img {
+          width: 100%;
+          height: 0;
+          padding-top: 60%;
+          margin: 0 0 20px 0;
+        }
+
+        &__body {
+          width: 100%;
+          padding: 0 36px 0 36px;
+
+          &__title {
+            display: none;
+          }
+
+          &__detailText {
+            margin: 0 0 20px 0;
+            font-size: 22px;
+          }
+
+          &__doors {
+            img {
+              height: 300px;
+              margin: 0 20px 0 0;
+            }
+
+            &__content {
+              margin: 20px 0 0 0;
+              font-size: 18px;
+            }
+          }
+        }
+      }
+
+      &__arrow {
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 64px;
+
+        &__left {
+          left: 10px;
+        }
+
+        &__right {
+          right: 10px;
+        }
+      }
+    }
+  }
+
+  // Мобильный 
+  @media (max-width: 768px) {
+    margin: 0 0 26px 0;
+
+    &__title {
+      padding: 112px 0 26px 0;
+      font-size: 24px;
+    }
+
+    &__subTitle {
+      margin: 0 0 26px 0;
+      font-size: 20px;
+    }
+
+    &__citiesList {
+      margin: 0 0 12px 0;
+
+      &__item {
+        margin: 0 24px 12px 24px;
+        font-size: 20px;
+      }
+    }
+
+    &__yearsList {
+      margin: 0 0 18px 0;
+
+      &__item {
+        margin: 0 24px 12px 24px;
+        font-size: 20px;
+      }
+    }
+
+    &__objectsList {
+      padding: 0 50px 0 50px;
+
+      &__item {
+        display: none;
+
+        &__title {
+          font-size: 20px;
+        }
+
+        &__img {
+          width: 100%;
+          height: 0;
+          padding-top: 80%;
+        }
+
+        &__body {
+          width: 100%;
+          padding: 0 32px 0 32px;
+
+          &__title {
+            display: none;
+          }
+
+          &__detailText {
+            margin: 0 0 18px 0;
+            font-size: 18px;
+          }
+
+          &__doors {
+            img {
+              height: 280px;
+              margin: 0 18px 0 0;
+            }
+
+            &__content {
+              margin: 18px 0 0 0;
+              font-size: 18px;
+            }
+          }
+        }
+      }
+
+      &__arrow {
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 58px;
+
+        &__left {
+          left: 8px;
+        }
+
+        &__right {
+          right: 8px;
+        }
+      }
+    }
+  }
+
+  // Маленький мобильный 
+  @media (max-width: 480px) {
+    margin: 0 0 24px 0;
+
+    &__title {
+      padding: 102px 0 24px 0;
+      font-size: 18px;
+    }
+
+    &__subTitle {
+      margin: 0 0 24px 0;
+      font-size: 16px;
+    }
+
+    &__citiesList {
+      margin: 0 0 12px 0;
+
+      &__item {
+        margin: 0 24px 12px 24px;
+        font-size: 16px;
+      }
+    }
+
+    &__yearsList {
+      margin: 0 0 18px 0;
+
+      &__item {
+        margin: 0 24px 12px 24px;
+        font-size: 16px;
+      }
+    }
+
+    &__objectsList {
+      padding: 0 40px 0 40px;
+
+      &__item {
+        display: none;
+
+        &__title {
+          font-size: 16px;
+        }
+
+        &__img {
+          width: 100%;
+          height: 0;
+          padding-top: 100%;
+        }
+
+        &__body {
+          width: 100%;
+          padding: 0 28px 0 28px;
+
+          &__title {
+            display: none;
+          }
+
+          &__detailText {
+            margin: 0 0 16px 0;
+            font-size: 14px;
+          }
+
+          &__doors {
+            img {
+              height: 200px;
+              margin: 0 12px 0 0;
+            }
+
+            &__content {
+              margin: 16px 0 0 0;
+              font-size: 14px;
+            }
+          }
+        }
+      }
+
+      &__arrow {
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 52px;
+
+        &__left {
+          left: 6px;
+        }
+
+        &__right {
+          right: 6px;
+        }
+      }
+    }
+  }
+}
