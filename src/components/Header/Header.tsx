@@ -24,9 +24,9 @@ function Header({
   };
 
   useEffect(() => {
-      const toggleMenu = () => {
+    const toggleMenu = () => {
       setIsOpen(!isOpen);
-      };
+    };
 
     if (!isOpen) return;
     const handleOutsideClick = (event: MouseEvent) => {
@@ -46,13 +46,13 @@ function Header({
     return () => {
       document.removeEventListener("mousedown", handleOutsideClick);
     };
-  }, [isOpen]); 
+  }, [isOpen]);
 
 
   return (
     <header id="contacts" className={styles.header}>
-     
-        <nav className={styles.header__nav}>
+
+      <nav className={styles.header__nav}>
         <a href="/">
           <img id="contacts" className={styles.header__logoImg} src={logo} alt="VellDoris" />
         </a>
@@ -62,12 +62,12 @@ function Header({
             handleClickWhatWillIget={handleClickWhatWillIget}
           />
         </ul>
-        <a className={styles.header__phone} href="tel:+7(812)606-75-51">
-          +7(812)606-75-51
+        <a className={styles.header__phone} href="tel:+78123099710">
+          +7 (812) 309-97-10 доб. 156
         </a>
       </nav>
 
-     {windowWidth < 1360 && (
+      {windowWidth < 1360 && (
         <button
           ref={btnRef}
           type="button"
@@ -91,14 +91,14 @@ function Header({
             handleClickWhatWillIget={handleClickWhatWillIget}
           />
           <li>
-            <a className={styles.header__phone} href="tel:+7(812)606-75-51">
-              +7(812)606-75-51
+            <a className={styles.header__phone} href="tel:+78123099710">
+              +7 (812) 309-97-10 доб. 156
             </a>
           </li>
         </ul>
       </nav>
 
-      
+
     </header>
   );
 }
