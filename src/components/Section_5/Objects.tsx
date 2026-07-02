@@ -48,8 +48,11 @@ function Objects() {
                 {
                   imgSrc: new URL('/src/assets/objects/2025/Санкт-Петербург Красное село Общеобразовательная школа и детский сад на 190 мест_02.jpg', import.meta.url).href,
                 },
+                {
+                  imgSrc: new URL('/src/assets/objects/2025/Санкт-Петербург Красное село Общеобразовательная школа и детский сад на 190 мест_03.jpg', import.meta.url).href,
+                },
               ],
-              content: 'Двери противопожарные и сотовые в пластике CPL, цвет Белый, Арабика песочная',
+              content: 'Двери противопожарные EIS 30 в CPL белый и сотовые облегченный Смарт в CPL арабика песочный класса прочности МД3',
             },
             {
               title: 'Санкт-Петербургская государственная консерватория им. Н.А. Римского-Корсакова.',
@@ -58,8 +61,14 @@ function Objects() {
                 {
                   imgSrc: new URL('/src/assets/objects/2025/Санкт-Петербургская государственная консерватория_01.jpg', import.meta.url).href,
                 },
+                {
+                  imgSrc: new URL('/src/assets/objects/2025/Санкт-Петербургская государственная консерватория_02.jpg', import.meta.url).href,
+                },
+                {
+                  imgSrc: new URL('/src/assets/objects/2025/Санкт-Петербургская государственная консерватория_03.jpg', import.meta.url).href,
+                },
               ],
-              content: 'Поставка дверей в эмали серии SCANDI 3P',
+              content: 'Поставка дверей Сканди 3P, Сканди 3V. Эмаль белая, система контроля доступа',
             },
             {
               title: 'Школа № 165, отделение дошкольного и начального образования',
@@ -71,8 +80,11 @@ function Objects() {
                 {
                   imgSrc: new URL('/src/assets/objects/2025/Санкт-Петербург Школа № 165, отделение дошкольного и начального образования_02.jpg', import.meta.url).href,
                 },
+                {
+                  imgSrc: new URL('/src/assets/objects/2025/Санкт-Петербург Школа № 165, отделение дошкольного и начального образования_03.jpg', import.meta.url).href,
+                },
               ],
-              content: 'Двери противопожарные и сотовые в пластике CPL, цвет Белый, Арабика песочная',
+              content: 'Двери противопожарные EIS 30 в CPL белый и сотовые облегченный Смарт в CPL арабика песочный класса прочности МД3',
             },
           ],
         },
@@ -127,23 +139,20 @@ function Objects() {
       title: 'Екатеринбург',
       years: [
         {
-          title: '2025 г',
+          title: '2024 г',
           objects: [
             {
               title: 'Академический районный суд',
-              imgSrc: new URL('/src/assets/objects/2025/Екатеринбург Академический районный суд.jpg', import.meta.url).href,
+              imgSrc: new URL('/src/assets/objects/2024/Екатеринбург Академический районный суд.jpg', import.meta.url).href,
               doors: [
                 {
-                  imgSrc: new URL('/src/assets/objects/2025/Екатеринбург Академический районный суд_01.jpg', import.meta.url).href,
+                  imgSrc: new URL('/src/assets/objects/2024/Екатеринбург Академический районный суд_01.jpg', import.meta.url).href,
                 },
                 {
-                  imgSrc: new URL('/src/assets/objects/2025/Екатеринбург Академический районный суд_02.jpg', import.meta.url).href,
-                },
-                {
-                  imgSrc: new URL('/src/assets/objects/2025/Екатеринбург Академический районный суд_03.jpg', import.meta.url).href,
+                  imgSrc: new URL('/src/assets/objects/2024/Екатеринбург Академический районный суд_02.jpg', import.meta.url).href,
                 },
               ],
-              content: 'Усиленные и сотовые двери в покрытии экошпон',
+              content: 'Усиленные и сотовые двери Смарт в покрытии экошпон венге браун. Дополнительно: фальшфрамугиг',
             },
           ],
         },
@@ -306,8 +315,11 @@ function Objects() {
                 {
                   imgSrc: new URL('/src/assets/objects/2025/Южно-Сахалинск Студенческий городок вместимостью 1500 мест в составе кампуса СахалинТех_02.jpg', import.meta.url).href,
                 },
+                {
+                  imgSrc: new URL('/src/assets/objects/2025/Южно-Сахалинск Студенческий городок вместимостью 1500 мест в составе кампуса СахалинТех_03.jpg', import.meta.url).href,
+                },
               ],
-              content: 'Двери противопожарные и сотовые в CPL цвет Дуб белый и Белый',
+              content: 'Двери противопожарные EIS 30 в CPL белый и сотовые Смарт в CPL дуб белый класса прочности МД3',
             },
           ],
         },
