@@ -154,6 +154,31 @@ function Objects() {
               ],
               content: 'Усиленные и сотовые двери Смарт в покрытии экошпон венге браун. Дополнительно: фальшфрамугиг',
             },
+            {
+              title: 'ДОО ЖК "Северная долина"',
+              imgSrc: new URL('/src/assets/objects/2024/Пышма Свердловская область ДОО ЖК Северная долина.jpg', import.meta.url).href,
+              doors: [
+                {
+                  imgSrc: new URL('/src/assets/objects/2024/Пышма Свердловская область ДОО ЖК Северная долина _01.jpg', import.meta.url).href,
+                },
+              ],
+              content: 'Двери сотовые и фрамуги в покрытии экошпон, цвет Дуб белый',
+            },
+          ],
+        },
+        {
+          title: '2018 г',
+          objects: [
+            {
+              title: 'ГОК гостиница "Лесная жемчужина"',
+              imgSrc: new URL('/src/assets/objects/2018/Свердловская обл гРевда ГОК гостиница Лесная жемчужина.jpg', import.meta.url).href,
+              doors: [
+                {
+                  imgSrc: new URL('/src/assets/objects/2018/Свердловская обл гРевда ГОК гостиница Лесная жемчужина_01.jpg', import.meta.url).href,
+                },
+              ],
+              content: 'Белые двери в CPL сотовые, усиленные, огнестойкие EI30/38dB',
+            },
           ],
         },
       ],
@@ -213,41 +238,6 @@ function Objects() {
                 },
               ],
               content: 'Двери противопожарные  CPL цвет Афромозия графит',
-            },
-          ],
-        },
-      ],
-    },
-    {
-      title: 'Свердловск',
-      years: [
-        {
-          title: '2024 г',
-          objects: [
-            {
-              title: 'ДОО ЖК "Северная долина"',
-              imgSrc: new URL('/src/assets/objects/2024/Пышма Свердловская область ДОО ЖК Северная долина.jpg', import.meta.url).href,
-              doors: [
-                {
-                  imgSrc: new URL('/src/assets/objects/2024/Пышма Свердловская область ДОО ЖК Северная долина _01.jpg', import.meta.url).href,
-                },
-              ],
-              content: 'Двери сотовые и фрамуги в покрытии экошпон, цвет Дуб белый',
-            },
-          ],
-        },
-        {
-          title: '2018 г',
-          objects: [
-            {
-              title: 'ГОК гостиница "Лесная жемчужина"',
-              imgSrc: new URL('/src/assets/objects/2018/Свердловская обл гРевда ГОК гостиница Лесная жемчужина.jpg', import.meta.url).href,
-              doors: [
-                {
-                  imgSrc: new URL('/src/assets/objects/2018/Свердловская обл гРевда ГОК гостиница Лесная жемчужина_01.jpg', import.meta.url).href,
-                },
-              ],
-              content: 'Белые двери в CPL сотовые, усиленные, огнестойкие EI30/38dB',
             },
           ],
         },
